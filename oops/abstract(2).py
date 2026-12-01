@@ -1,13 +1,13 @@
-# from abc import ABC ,abstractmethod
-# class student(ABC):
-#     @abstractmethod
-#     def info(self,age):
-#         pass
-class principla():
+from abc import ABC ,abstractmethod
+class student(ABC):
+    @abstractmethod
+    def info(self,age):
+        pass
+class principla(student):
     def info(self,age):
         print("student age:",age)
 
-class students():
+class students(student):
     def info(self,age):
         print("student age:",age)
 
