@@ -38,19 +38,44 @@
 # print("DATE:",date)
 # print("YEAR:",date.year)
 
+# import datetime
+# date=datetime.datetime.now()
+# print("DATE:",date)
+# print("YEAR:",date.year)
+
+
+
 # import os
 # print(os.getcwd)
 # print(os.listdir)
 
+# import os
+# print(os.getcwd)
+# print(os.listdir)
+# print(os.access)
+# print(os.add_dll_directory)
+
 # import sys
 # print(sys.version)
 # print(sys.platform)
+# import sys
+# print(sys.version)
+# print(sys.platform)
+# print(sys.abi_info)
+# print(sys.api_version)
+# print(sys.argv)
+# print(sys.base_exec_prefix)
 
 
 # import time
 # print(time.time())
 # print(time.ctime())
 # print(time.sleep(3))
+# import time
+# print(time.time())
+# print(time.ctime())
+# print(time.sleep(4))
+
 
 
 # import statistics
@@ -58,8 +83,28 @@
 # print(statistics.mode(d))
 # print(statistics.median(d))
 # print(statistics.mean(d))
+# import statistics
+# d=[10,20,30,40,45,70]
+# print(statistics.mode(d))
+# print(statistics.median(d))
+# print(statistics.mean(d))
+
 import json
 d='{"name" : "sima","age":19,"city":"surendnagar"}'
 # json_data=json.dumps(d)
 json_data=json.loads(d)
 print("json data:",json_data)
+
+import itertools
+for i in itertools.count(5):
+    if i < 8:
+        break
+    print(i)
+# for i in itertools.cycle():
+#     if i < 10:
+#         break
+#     print(i)
+# for i in itertools.repeat(7):
+#     if i <8:
+#         break
+#     print(i)
