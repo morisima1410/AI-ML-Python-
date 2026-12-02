@@ -8,20 +8,20 @@
 # print(random.randint(10,20))
 # print(random.choice(['A','B','C','D']))
 
-import math
-print(math.factorial(10))
-print(math.sqrt(50))
-print(math.pi)
-print(math.gcd(15))
-print(math.asin(0.1))
-print(math.asinh(12))
-print(math.ceil(12))
-print(math.tan(15))
-print(math.cos(-23))
-print(math.cosh(-12))
-print(math.acosh(56))
-print(math.floor(34))
-print(math.atan(15))
+# import math
+# print(math.factorial(10))
+# print(math.sqrt(50))
+# print(math.pi)
+# print(math.gcd(15))
+# print(math.asin(0.1))
+# print(math.asinh(12))
+# print(math.ceil(12))
+# print(math.tan(15))
+# print(math.cos(-23))
+# print(math.cosh(-12))
+# print(math.acosh(56))
+# print(math.floor(34))
+# print(math.atan(15))
 
 
 # import random
@@ -33,4 +33,33 @@ print(math.atan(15))
 # print("byte
 # print(random.gauss(25))s:",a)
 
+# import datetime
+# date=datetime.datetime.now()
+# print("DATE:",date)
+# print("YEAR:",date.year)
 
+# import os
+# print(os.getcwd)
+# print(os.listdir)
+
+# import sys
+# print(sys.version)
+# print(sys.platform)
+
+
+# import time
+# print(time.time())
+# print(time.ctime())
+# print(time.sleep(3))
+
+
+# import statistics
+# d=[10,20,30,40]
+# print(statistics.mode(d))
+# print(statistics.median(d))
+# print(statistics.mean(d))
+import json
+d='{"name" : "sima","age":19,"city":"surendnagar"}'
+# json_data=json.dumps(d)
+json_data=json.loads(d)
+print("json data:",json_data)
