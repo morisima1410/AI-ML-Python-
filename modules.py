@@ -89,22 +89,29 @@
 # print(statistics.median(d))
 # print(statistics.mean(d))
 
-import json
-d='{"name" : "sima","age":19,"city":"surendnagar"}'
-# json_data=json.dumps(d)
-json_data=json.loads(d)
-print("json data:",json_data)
+# import json
+# d='{"name" : "sima","age":19,"city":"surendnagar"}'
+# # json_data=json.dumps(d)
+# json_data=json.loads(d)
+# print("json data:",json_data)
 
-import itertools
-for i in itertools.count(5):
-    if i < 8:
-        break
-    print(i)
-# for i in itertools.cycle():
-#     if i < 10:
+# import itertools
+# for i in itertools.count(1):
+#     if i > 9:
+#         print(i)
 #         break
-#     print(i)
-# for i in itertools.repeat(7):
-#     if i <8:
-#         break
-#     print(i)
+       
+# import hashlib
+# text="hello"
+# hash=hashlib.md5(text.encode())
+# print(hash.hexdigest())
+# print(hash)
+
+
+import hashlib
+text='hello world..'
+result=hashlib.sha256(text.encode())
+text1=hashlib.sha512(text.encode())
+print(text1.hexdigest())
+print(result.hexdigest())
+# print(result)
