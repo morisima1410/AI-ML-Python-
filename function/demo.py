@@ -30,11 +30,15 @@
 #     return n4
 # result=sub(100,30,40)
 # print(result)
+def sub(n1,n3):
+    n4=n1+n3
+    return n4
+r= sub(20,35)    
 
-def student(math_marks,sci_marks):
-    return math_marks,sci_marks
-mark=student(60,74)
-print(mark)
+# def student(math_marks,sci_marks):
+#     return math_marks,sci_marks
+# mark=student(60,74)
+# print(mark)
 
     
 

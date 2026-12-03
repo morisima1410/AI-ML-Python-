@@ -95,23 +95,44 @@
 # json_data=json.loads(d)
 # print("json data:",json_data)
 
-# import itertools
-# for i in itertools.count(1):
-#     if i > 9:
-#         print(i)
-#         break
+import itertools
+for i in itertools.count(1):
+    if i > 8:
+        print(i)
+        break
        
 # import hashlib
 # text="hello"
 # hash=hashlib.md5(text.encode())
 # print(hash.hexdigest())
 # print(hash)
+# import hashlib
+# text="hello"
+# hash=hashlib.sha224(text.encode())
+# print(hash.hexdigest())
+# print(hash)
 
+# import hashlib
+# text='hello world..'
+# result=hashlib.sha256(text.encode())
+# text1=hashlib.sha512(text.encode())
+# print(text1.hexdigest())
+# print(result.hexdigest())
+# # print(result)
 
-import hashlib
-text='hello world..'
-result=hashlib.sha256(text.encode())
-text1=hashlib.sha512(text.encode())
-print(text1.hexdigest())
-print(result.hexdigest())
-# print(result)
+# import hashlib
+# text= 'hello'
+# result = hashlib.sha256(text.encode())
+# text1 = hashlib.sha512(text.encode())
+# text2 = hashlib.sha224(text.encode())
+# text3 = hashlib.sha1(text.encode())
+# text4 = hashlib.sha3_224(text.encode())
+# text5 = hashlib.sha3_256(text.encode())
+# text6 = hashlib.sha3_384(text.encode())
+# print(text6.hexdigest())
+# print(text5.hexdigest())
+# print(text4.hexdigest())
+# print(text3.hexdigest())
+# print(text2.hexdigest())
+# print(text1.hexdigest())
+# print(result.hexdigest())
